@@ -1,13 +1,13 @@
 {
-  "last_successful_refresh_utc": "2026-12-08 01:31:07 UTC",
-  "last_successful_refresh_zurich": "2026-12-08 02:31:07 CET",
-  "last_attempt_utc": "2026-12-08 01:31:07 UTC",
-  "last_attempt_zurich": "2026-12-08 02:31:07 CET",
+  "last_successful_refresh_utc": "2026-12-08 23:16:29 UTC",
+  "last_successful_refresh_zurich": "2026-12-09 00:16:29 CET",
+  "last_attempt_utc": "2026-12-08 23:16:29 UTC",
+  "last_attempt_zurich": "2026-12-09 00:16:29 CET",
   "trigger": "github_actions",
   "status": "success",
   "series_succeeded": 9,
   "series_failed": 0,
-  "any_new_data": false,
+  "any_new_data": true,
   "series": {
     "gdp_real": {
       "name": "Real GDP",
@@ -162,14 +162,14 @@
       "source_url": "https://fred.stlouisfed.org/series/DEXSZUS",
       "primary": true,
       "first_obs_date": "1971-01-04",
-      "latest_obs_date": "2026-11-23",
-      "latest_value": 0.8426,
-      "prev_obs_date": "2026-11-20",
-      "prev_value": 0.8394,
-      "row_count": 14015,
+      "latest_obs_date": "2026-12-04",
+      "latest_value": 0.851,
+      "prev_obs_date": "2026-12-03",
+      "prev_value": 0.8518,
+      "row_count": 14023,
       "status": "ok",
       "error_message": null,
-      "data_changed": false
+      "data_changed": true
     }
   }
 }

@@ -1,13 +1,13 @@
 {
-  "last_successful_refresh_utc": "2026-12-11 05:30:31 UTC",
-  "last_successful_refresh_zurich": "2026-12-11 06:30:31 CET",
-  "last_attempt_utc": "2026-12-11 05:30:31 UTC",
-  "last_attempt_zurich": "2026-12-11 06:30:31 CET",
+  "last_successful_refresh_utc": "2026-12-12 05:24:36 UTC",
+  "last_successful_refresh_zurich": "2026-12-12 06:24:36 CET",
+  "last_attempt_utc": "2026-12-12 05:24:36 UTC",
+  "last_attempt_zurich": "2026-12-12 06:24:36 CET",
   "trigger": "github_actions",
   "status": "success",
   "series_succeeded": 9,
   "series_failed": 0,
-  "any_new_data": false,
+  "any_new_data": true,
   "series": {
     "gdp_real": {
       "name": "Real GDP",
@@ -18,14 +18,14 @@
       "source_url": "https://fred.stlouisfed.org/series/CLVMNACSCAB1GQCH",
       "primary": true,
       "first_obs_date": "1995-01-01",
-      "latest_obs_date": "2026-04-01",
-      "latest_value": 214612.3,
-      "prev_obs_date": "2026-01-01",
-      "prev_value": 210642.2,
-      "row_count": 126,
+      "latest_obs_date": "2026-07-01",
+      "latest_value": 213757.4,
+      "prev_obs_date": "2026-04-01",
+      "prev_value": 213875.6,
+      "row_count": 127,
       "status": "ok",
       "error_message": null,
-      "data_changed": false
+      "data_changed": true
     },
     "hicp_index": {
       "name": "Headline Inflation (HICP)",

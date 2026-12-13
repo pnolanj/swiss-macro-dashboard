@@ -1,13 +1,13 @@
 {
-  "last_successful_refresh_utc": "2026-12-12 05:24:36 UTC",
-  "last_successful_refresh_zurich": "2026-12-12 06:24:36 CET",
-  "last_attempt_utc": "2026-12-12 05:24:36 UTC",
-  "last_attempt_zurich": "2026-12-12 06:24:36 CET",
+  "last_successful_refresh_utc": "2026-12-13 04:02:19 UTC",
+  "last_successful_refresh_zurich": "2026-12-13 05:02:19 CET",
+  "last_attempt_utc": "2026-12-13 04:02:19 UTC",
+  "last_attempt_zurich": "2026-12-13 05:02:19 CET",
   "trigger": "github_actions",
   "status": "success",
   "series_succeeded": 9,
   "series_failed": 0,
-  "any_new_data": true,
+  "any_new_data": false,
   "series": {
     "gdp_real": {
       "name": "Real GDP",
@@ -25,7 +25,7 @@
       "row_count": 127,
       "status": "ok",
       "error_message": null,
-      "data_changed": true
+      "data_changed": false
     },
     "hicp_index": {
       "name": "Headline Inflation (HICP)",

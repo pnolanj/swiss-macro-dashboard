@@ -18,3 +18,4 @@ refresh_timestamp_utc,refresh_timestamp_zurich,trigger,series_succeeded,series_f
 2026-12-12 05:24:36 UTC,2026-12-12 06:24:36 CET,github_actions,9,0,True,success,All series refreshed cleanly; new observations persisted.
 2026-12-13 04:02:19 UTC,2026-12-13 05:02:19 CET,github_actions,9,0,False,success,All series refreshed cleanly; no new upstream observations.
 2026-12-14 03:28:17 UTC,2026-12-14 04:28:17 CET,github_actions,9,0,False,success,All series refreshed cleanly; no new upstream observations.
+2026-12-15 09:42:39 UTC,2026-12-15 10:42:39 CET,github_actions,9,0,True,success,All series refreshed cleanly; new observations persisted.

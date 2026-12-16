@@ -1,13 +1,13 @@
 {
-  "last_successful_refresh_utc": "2026-12-16 05:41:00 UTC",
-  "last_successful_refresh_zurich": "2026-12-16 06:41:00 CET",
-  "last_attempt_utc": "2026-12-16 05:41:00 UTC",
-  "last_attempt_zurich": "2026-12-16 06:41:00 CET",
+  "last_successful_refresh_utc": "2026-12-16 20:52:40 UTC",
+  "last_successful_refresh_zurich": "2026-12-16 21:52:40 CET",
+  "last_attempt_utc": "2026-12-16 20:52:40 UTC",
+  "last_attempt_zurich": "2026-12-16 21:52:40 CET",
   "trigger": "github_actions",
   "status": "success",
   "series_succeeded": 9,
   "series_failed": 0,
-  "any_new_data": true,
+  "any_new_data": false,
   "series": {
     "gdp_real": {
       "name": "Real GDP",
@@ -61,7 +61,7 @@
       "row_count": 79,
       "status": "ok",
       "error_message": null,
-      "data_changed": true
+      "data_changed": false
     },
     "snb_policy_rate": {
       "name": "SNB Official Policy Rate",
@@ -133,7 +133,7 @@
       "row_count": 329,
       "status": "ok",
       "error_message": null,
-      "data_changed": true
+      "data_changed": false
     },
     "yield_10y": {
       "name": "10-Year Swiss Government Bond Yield",
@@ -151,7 +151,7 @@
       "row_count": 863,
       "status": "ok",
       "error_message": null,
-      "data_changed": true
+      "data_changed": false
     },
     "usd_chf": {
       "name": "USD/CHF Spot Exchange Rate",

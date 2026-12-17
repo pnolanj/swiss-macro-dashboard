@@ -1,13 +1,13 @@
 {
-  "last_successful_refresh_utc": "2026-12-16 20:52:40 UTC",
-  "last_successful_refresh_zurich": "2026-12-16 21:52:40 CET",
-  "last_attempt_utc": "2026-12-16 20:52:40 UTC",
-  "last_attempt_zurich": "2026-12-16 21:52:40 CET",
+  "last_successful_refresh_utc": "2026-12-17 17:45:42 UTC",
+  "last_successful_refresh_zurich": "2026-12-17 18:45:42 CET",
+  "last_attempt_utc": "2026-12-17 17:45:42 UTC",
+  "last_attempt_zurich": "2026-12-17 18:45:42 CET",
   "trigger": "github_actions",
   "status": "success",
   "series_succeeded": 9,
   "series_failed": 0,
-  "any_new_data": false,
+  "any_new_data": true,
   "series": {
     "gdp_real": {
       "name": "Real GDP",
@@ -36,14 +36,14 @@
       "source_url": "https://fred.stlouisfed.org/series/CP0000CHM086NEST",
       "primary": true,
       "first_obs_date": "2004-12-01",
-      "latest_obs_date": "2026-10-01",
-      "latest_value": 101.77,
-      "prev_obs_date": "2026-09-01",
-      "prev_value": 101.37,
-      "row_count": 263,
+      "latest_obs_date": "2026-11-01",
+      "latest_value": 101.05,
+      "prev_obs_date": "2026-10-01",
+      "prev_value": 101.77,
+      "row_count": 264,
       "status": "ok",
       "error_message": null,
-      "data_changed": false
+      "data_changed": true
     },
     "unemp_rate": {
       "name": "Unemployment Rate (Ages 15\u201374)",

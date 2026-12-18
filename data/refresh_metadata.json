@@ -1,13 +1,13 @@
 {
-  "last_successful_refresh_utc": "2026-12-17 17:45:42 UTC",
-  "last_successful_refresh_zurich": "2026-12-17 18:45:42 CET",
-  "last_attempt_utc": "2026-12-17 17:45:42 UTC",
-  "last_attempt_zurich": "2026-12-17 18:45:42 CET",
+  "last_successful_refresh_utc": "2026-12-18 17:29:23 UTC",
+  "last_successful_refresh_zurich": "2026-12-18 18:29:23 CET",
+  "last_attempt_utc": "2026-12-18 17:29:23 UTC",
+  "last_attempt_zurich": "2026-12-18 18:29:23 CET",
   "trigger": "github_actions",
   "status": "success",
   "series_succeeded": 9,
   "series_failed": 0,
-  "any_new_data": true,
+  "any_new_data": false,
   "series": {
     "gdp_real": {
       "name": "Real GDP",
@@ -43,7 +43,7 @@
       "row_count": 264,
       "status": "ok",
       "error_message": null,
-      "data_changed": true
+      "data_changed": false
     },
     "unemp_rate": {
       "name": "Unemployment Rate (Ages 15\u201374)",

@@ -1,12 +1,12 @@
 {
   "last_successful_refresh_utc": "2026-12-18 17:29:23 UTC",
   "last_successful_refresh_zurich": "2026-12-18 18:29:23 CET",
-  "last_attempt_utc": "2026-12-18 17:29:23 UTC",
-  "last_attempt_zurich": "2026-12-18 18:29:23 CET",
+  "last_attempt_utc": "2026-12-19 16:40:58 UTC",
+  "last_attempt_zurich": "2026-12-19 17:40:58 CET",
   "trigger": "github_actions",
-  "status": "success",
-  "series_succeeded": 9,
-  "series_failed": 0,
+  "status": "partial_failure",
+  "series_succeeded": 3,
+  "series_failed": 6,
   "any_new_data": false,
   "series": {
     "gdp_real": {
@@ -23,8 +23,8 @@
       "prev_obs_date": "2026-04-01",
       "prev_value": 213875.6,
       "row_count": 127,
-      "status": "ok",
-      "error_message": null,
+      "status": "error",
+      "error_message": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CLVMNACSCAB1GQCH",
       "data_changed": false
     },
     "hicp_index": {
@@ -41,8 +41,8 @@
       "prev_obs_date": "2026-10-01",
       "prev_value": 101.77,
       "row_count": 264,
-      "status": "ok",
-      "error_message": null,
+      "status": "error",
+      "error_message": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=CP0000CHM086NEST",
       "data_changed": false
     },
     "unemp_rate": {
@@ -59,8 +59,8 @@
       "prev_obs_date": "2026-04-01",
       "prev_value": 4.9,
       "row_count": 79,
-      "status": "ok",
-      "error_message": null,
+      "status": "error",
+      "error_message": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRUN74TTCHQ156N",
       "data_changed": false
     },
     "snb_policy_rate": {
@@ -129,10 +129,10 @@
       "latest_obs_date": "2026-11-01",
       "latest_value": -0.045,
       "prev_obs_date": "2026-10-01",
-      "prev_value": -0.0411363636,
+      "prev_value": -0.041136,
       "row_count": 329,
-      "status": "ok",
-      "error_message": null,
+      "status": "error",
+      "error_message": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=IR3TIB01CHM156N",
       "data_changed": false
     },
     "yield_10y": {
@@ -149,8 +149,8 @@
       "prev_obs_date": "2026-10-01",
       "prev_value": 0.51,
       "row_count": 863,
-      "status": "ok",
-      "error_message": null,
+      "status": "error",
+      "error_message": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRLTLT01CHM156N",
       "data_changed": false
     },
     "usd_chf": {
@@ -167,8 +167,8 @@
       "prev_obs_date": "2026-12-10",
       "prev_value": 0.8621,
       "row_count": 14028,
-      "status": "ok",
-      "error_message": null,
+      "status": "error",
+      "error_message": "403 Client Error: Forbidden for url: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXSZUS",
       "data_changed": false
     }
   }

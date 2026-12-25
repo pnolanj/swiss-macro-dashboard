@@ -1,8 +1,8 @@
 {
-  "last_successful_refresh_utc": "2026-12-24 18:26:42 UTC",
-  "last_successful_refresh_zurich": "2026-12-24 19:26:42 CET",
-  "last_attempt_utc": "2026-12-24 18:26:42 UTC",
-  "last_attempt_zurich": "2026-12-24 19:26:42 CET",
+  "last_successful_refresh_utc": "2026-12-25 18:28:21 UTC",
+  "last_successful_refresh_zurich": "2026-12-25 19:28:21 CET",
+  "last_attempt_utc": "2026-12-25 18:28:21 UTC",
+  "last_attempt_zurich": "2026-12-25 19:28:21 CET",
   "trigger": "github_actions",
   "status": "success",
   "series_succeeded": 9,
